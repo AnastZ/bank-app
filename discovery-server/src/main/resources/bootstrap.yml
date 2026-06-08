@@ -1,0 +1,15 @@
+# discovery-server
+spring:
+  application:
+    name: discovery
+  cloud:
+    config:
+      discovery:
+        enabled: true
+        service-id: config-server
+      fail-fast: true
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: ${EUREKA_URL:http://localhost:8700/eureka/}

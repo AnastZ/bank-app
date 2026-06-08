@@ -1,4 +1,4 @@
-package ru.ya.practicum.bank;
+package ru.ya.practicum.bank.accounts;
 
 /**
  * Hello world!

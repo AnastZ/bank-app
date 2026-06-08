@@ -1,0 +1,20 @@
+# config-server
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/ваш-аккаунт/config-repo
+          default-label: main
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8700/eureka/
+    register-with-eureka: true
+    fetch-registry: true
